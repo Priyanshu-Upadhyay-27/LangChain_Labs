@@ -1,0 +1,12 @@
+Static prompts are normal strings which are sent as it is to the LLM, without any change. While Dynamic prompt, contains
+variable which can have different values for different requests.
+The problem with building dynamic prompts using plain Python f-strings is that they're easy to break: a missing variable,
+a typo, or inconsistent wording across your codebase. F-strings uses Eager evaluation, i.e., the python tries to fill the
+variable as soon as it finds it, and if that variable doesn't exist, an error comes or sometime to avoid a program crash,
+None is filled there, which causes problems. Also, f-string flattens the whole string, but LLMs want structured text messages,
+like
+user: (blah blah)
+system: (xyz)
+model: (abc)
+but f-string doesn't keep this structure, it converts it into a string object with no layers or structure.
+The prompt also isn't reusable or testable as an object. Templates solve that.
