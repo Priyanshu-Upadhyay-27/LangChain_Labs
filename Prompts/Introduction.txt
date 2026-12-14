@@ -18,3 +18,8 @@ It can be saved and loaded, and shared across your project, so prompts live in o
 It produces a single string, which suits simple completion-style prompts.
 
 A ChatPromptTemplate is a template for a list of messages, where each message can have its own variables.
+Messages are written as (role, text) tuples, and each text can contain variables.
+Prefer this over PromptTemplate when talking to chat models, since you'll almost always need a system message.
+invoke returns a prompt object holding the message list, which you can feed to a model. format_messages gives you the
+messages directly.
+
