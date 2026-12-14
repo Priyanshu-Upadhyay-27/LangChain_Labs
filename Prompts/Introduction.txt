@@ -13,6 +13,8 @@ The prompt also isn't reusable or testable as an object. Templates solve that.
 
 A PromptTemplate is a reusable text prompt with named placeholders.
 It validates variables, so a missing input raises an error instead of silently producing a broken prompt.
-It's a runnable, so it can be piped: template | model | parser. Used that way, you call .invoke({"topic": ..., "audience": ...}) and the result is the final output.
+It's runnable, so it can be piped: template | model | parser. Used that way, you call .invoke({"topic": ..., "audience": ...}) and the result is the final output.
 It can be saved and loaded, and shared across your project, so prompts live in one place.
 It produces a single string, which suits simple completion-style prompts.
+
+A ChatPromptTemplate is a template for a list of messages, where each message can have its own variables.
