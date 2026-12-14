@@ -23,3 +23,5 @@ Prefer this over PromptTemplate when talking to chat models, since you'll almost
 invoke returns a prompt object holding the message list, which you can feed to a model. format_messages gives you the
 messages directly.
 
+PromptTemplate vs ChatPromptTemplate in one line: PromptTemplate makes one string, and ChatPromptTemplate makes a
+structured list of role-tagged messages.
