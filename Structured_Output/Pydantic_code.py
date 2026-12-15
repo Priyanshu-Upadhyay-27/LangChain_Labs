@@ -4,7 +4,6 @@ from typing import Optional
 
 #In the dictionary below, default value can be given and later can be skipped in the new dictionary
 class student(BaseModel):
-
     name: str = "Priyanshu"
     age: Optional[int] = None # optional value is used to send any optional parameter
     email: EmailStr

@@ -1,0 +1,12 @@
+Structured output means getting the response back as data that follows a schema you define, such as JSON with specific
+fields and types, instead of a paragraph you have to pick apart.
+
+Example: instead of "The customer seems unhappy about a late delivery and wants a refund," you get:
+{"sentiment": "negative", "issue": "late delivery", "wants_refund": true}
+
+Why you need it:
+Code can't reliably use prose. Your app needs fields it can read, store, or branch on.
+Free-text parsing is fragile. Regex on model output breaks when the wording shifts slightly.
+It's the foundation of pipelines and agents. Extraction (resumes, invoices, tickets), classification, routing,
+and tool calling all depend on predictable output.
+It makes failures detectable. A schema gives you something to validate against, so you know when output is wrong.
