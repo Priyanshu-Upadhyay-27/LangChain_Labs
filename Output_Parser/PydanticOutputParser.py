@@ -20,7 +20,7 @@ model = ChatGoogleGenerativeAI(model="gemini-2.5-flash")
 
 class Adult(BaseModel):
     name: str = Field(description="Name of the person")
-    age: int = Field(description="Age pf the Person")
+    age: int = Field(description="Age of the Person")
     city: str = Field(description="City of the person from where he belongs")
 
 parser = PydanticOutputParser(pydantic_object = Adult)
