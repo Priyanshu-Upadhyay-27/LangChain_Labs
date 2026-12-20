@@ -1,4 +1,4 @@
-# take text file and convert it into common document object
+# take a text file and convert it into a common document object
 from langchain_community.document_loaders import TextLoader
 from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_core.prompts import PromptTemplate
