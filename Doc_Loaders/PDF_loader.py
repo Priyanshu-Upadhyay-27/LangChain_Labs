@@ -1,6 +1,6 @@
 # It is used to read pdf files, which are simple and have computer like text and not scanned images. It works upon the
-# Pypdf library. It works page by page, i.e., it makes the langchain document object for each page separately and return
-# it as a list.
+# Pypdf library. It works page by page, i.e., it makes the langchain document object for each page separately and
+# returns it as a list.
 from langchain_community.document_loaders import PyPDFLoader
 from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_core.prompts import PromptTemplate

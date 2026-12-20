@@ -37,3 +37,12 @@ one by one using a loop.
 There are two types of runnables: Task Specific Runnables which are fundamental langchain components likes ChatOpenAI,
 PromptTemplate etc which are later converted to standard code using Runnable abstract class, while Primitive Runnable
 are used to connect task specific runnables which help in making complex workflows.
+
+Data flow is what matters
+Each step's output becomes the next step's input, so you must know the shape each component expects and returns:
+
+Component	             Takes	                                   Returns
+Prompt template	      a dict of variables	              a prompt value (messages)
+Chat model	          messages, a prompt value, or a string	     an AIMessage
+StrOutputParser	      an AIMessage	                               a string
+Retriever	          a query string	                         a list of Documents
